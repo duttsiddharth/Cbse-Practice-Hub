@@ -734,7 +734,7 @@ export default function CBSEPracticeHub() {
         <div style={{ display:"inline-flex", alignItems:"center", gap:6, background:"rgba(255,255,255,0.12)",
           border:"1px solid rgba(255,255,255,0.25)", borderRadius:20, padding:"5px 14px", fontSize:12,
           color:"rgba(255,255,255,0.9)", fontWeight:600, marginBottom:18 }}>
-          ✨ CBSE 2026–27 · 405 Free Worksheets Available
+          ✨ CBSE 2026–27 · 405 Worksheets · 3 Free per Class
         </div>
         <h1 style={{ fontSize:40, fontWeight:900, color:"#fff", margin:"0 0 14px", letterSpacing:"-1.5px", lineHeight:1.1 }}>
           Practice Smarter with<br/><span style={{ color:"#fbbf24" }}>CBSE Worksheets</span>
